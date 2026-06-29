@@ -1,0 +1,4 @@
+node_modules/
+data/*.jsonl
+data/state.json
+logs/

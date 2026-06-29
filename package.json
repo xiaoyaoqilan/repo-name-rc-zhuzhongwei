@@ -1,0 +1,13 @@
+{
+  "name": "notification-center",
+  "version": "0.1.0",
+  "description": "Internal HTTP notification delivery service with at-least-once semantics, zero DB, JSONL persistence",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
